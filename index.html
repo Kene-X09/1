@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FastCare EHR Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-layout">
+      <aside class="sidebar">
+        <div class="brand"><span class="brand-badge">A</span> FastCare EHR</div>
+        <nav>
+          <a class="nav-item active">Dashboard</a>
+          <a class="nav-item">Patient List</a>
+          <a class="nav-item">Labs</a>
+          <a class="nav-item">Tasks</a>
+        </nav>
+        <div class="sidebar-bottom">
+          <a class="nav-item">Settings</a>
+          <a class="nav-item">Help Center</a>
+          <div class="profile">
+            <img src="https://i.pravatar.cc/80?img=12" alt="Doctor avatar" />
+            <div>
+              <strong>Dr Amaka Okafor</strong>
+              <p>Physician</p>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <h1>University of Nigeria Teaching Hospital</h1>
+          <div class="sync">Synced · Last: 2 min ago</div>
+        </header>
+
+        <section class="search-banner">
+          <input type="text" placeholder="Search by Name, ID, Phone, or Scan QR" />
+          <button>⌗</button>
+        </section>
+
+        <section class="welcome-row">
+          <div>
+            <h2>Welcome Dr Amaka,</h2>
+            <p>I hope you had a great night’s rest. Have a nice day at work.</p>
+          </div>
+          <div class="date-card">
+            <span>Today’s Date</span>
+            <strong id="todayDate">1st July, 2023</strong>
+          </div>
+        </section>
+
+        <section class="grid top-grid">
+          <article class="card patients">
+            <div class="card-head"><h3>Recent Patients</h3><a href="#">See all</a></div>
+            <ul>
+              <li><img src="https://i.pravatar.cc/60?img=5" alt="" /><div><strong>Robert Chen</strong><p>P001235</p><span>2 hours ago</span></div></li>
+              <li><img src="https://i.pravatar.cc/60?img=48" alt="" /><div><strong>Sarah Johnson</strong><p>P001234</p><span>15 mins ago</span></div></li>
+              <li><img src="https://i.pravatar.cc/60?img=32" alt="" /><div><strong>Mary Williams</strong><p>P001312</p><span>5 hours ago</span></div></li>
+              <li><img src="https://i.pravatar.cc/60?img=15" alt="" /><div><strong>James David</strong><p>P002314</p><span>30 mins ago</span></div></li>
+            </ul>
+          </article>
+
+          <article class="card alerts">
+            <div class="card-head"><h3>Notifications & Tasks</h3><span class="badge">4</span></div>
+            <ul>
+              <li><div><strong>Lab results ready</strong><p>Patient: Sarah Johnson</p><small>2 hours ago</small></div><span class="pill high">high</span></li>
+              <li><div><strong>Follow-up due</strong><p>Patient: Robert Chen</p><small>Today</small></div><span class="pill med">medium</span></li>
+              <li><div><strong>Prescription approval needed</strong><p>Patient: Mary Williams</p><small>Yesterday</small></div><span class="pill high">high</span></li>
+              <li><div><strong>Annual checkup reminder</strong><p>Patient: James Davis</p><small>Tomorrow</small></div><span class="pill low">low</span></li>
+            </ul>
+          </article>
+        </section>
+
+        <section class="grid bottom-grid">
+          <article class="card queue">
+            <h3>Today’s Queue</h3>
+            <div class="queue-item current"><div><strong>Current Patient</strong><p>Amara Johnson</p></div><span>In Progress</span></div>
+            <div class="queue-item"><div><strong>Next</strong><p>Ibrahim Okafor</p></div><span>10:30 AM</span></div>
+            <div class="queue-item"><div><strong>Waiting</strong><p>Grace Adebayo</p></div><span>11:00 AM</span></div>
+            <button class="cta">Call Next Patient</button>
+          </article>
+
+          <article class="card actions">
+            <h3>Quick Actions</h3>
+            <ul>
+              <li>New Patients <span>›</span></li>
+              <li>Start Visit <span>›</span></li>
+              <li>Lab Orders <span>›</span></li>
+              <li>Emergency <span>›</span></li>
+            </ul>
+          </article>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
